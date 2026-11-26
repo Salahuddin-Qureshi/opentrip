@@ -59,7 +59,7 @@ export default function DestinationsSection({ onSelect }) {
           </p>
           <div className="destinations-nav-row">
             <Button
-              variant="outline"
+              variant="primary"
               onClick={() => {
                 if (nav) {
                   nav.navigate("destinations");

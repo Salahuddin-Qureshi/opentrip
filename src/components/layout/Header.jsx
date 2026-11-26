@@ -132,12 +132,12 @@ export default function Header({ onPlan, onExplore }) {
           </div>
           <div className="utility-links">
             <a
-              href="tel:+922135248191"
+              href="tel:+923101816191"
               className="utility-link"
-              title="Call OPEN TRIP Desk"
+              title="Call Us: +92 310 1816 191"
             >
               <Icon name="phone" size={13} />
-              <span>Call Us: +92 21 3524 8191</span>
+              <span>Call Us: +92 310 1816 191</span>
             </a>
             <span className="utility-divider">|</span>
             <a
@@ -154,10 +154,10 @@ export default function Header({ onPlan, onExplore }) {
             <a
               href="mailto:info@opentrip.pk"
               className="utility-link"
-              title="Email OPEN TRIP"
+              title="Email: info@opentrip.pk"
             >
               <Icon name="mail" size={13} />
-              <span>Email Us</span>
+              <span>info@opentrip.pk</span>
             </a>
           </div>
         </div>

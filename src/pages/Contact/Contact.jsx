@@ -13,7 +13,6 @@ const CONTACT_PHONES = [
   { label: "Phone Line 2", number: "0317 8224102", tel: "03178224102" },
   { label: "Phone Line 3", number: "0317 8224103", tel: "03178224103" },
   { label: "Phone Line 4", number: "0317 8224104", tel: "03178224104" },
-  { label: "Karachi Desk", number: "+92 21 3524 8191", tel: "+922135248191" },
 ];
 
 const WHATSAPP_CONTACTS = [
@@ -636,11 +635,11 @@ export default function ContactPage() {
 
       <Footer />
 
-  {
-    dialog?.type === "trip" && (
-      <TripDialog trip={dialog.trip} onClose={() => setDialog(null)} />
-    )
-  }
+      {
+        dialog?.type === "trip" && (
+          <TripDialog trip={dialog.trip} onClose={() => setDialog(null)} />
+        )
+      }
     </div >
   );
 }

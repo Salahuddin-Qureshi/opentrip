@@ -999,17 +999,16 @@
 }
 
 @media (max-width: 900px) {
+  .about-hero-bg {
+    display: none !important;
+  }
+
+  .about-hero {
+    background: linear-gradient(180deg, #011438 0%, #012061 50%, #022f82 100%) !important;
+  }
+
   .about-hero-shade {
-    mask-image: none !important;
-    -webkit-mask-image: none !important;
-    background: linear-gradient(
-      180deg,
-      rgba(1, 32, 97, 0.84) 0%,
-      rgba(1, 32, 97, 0.7) 48%,
-      rgba(1, 32, 97, 0.58) 100%
-    ) !important;
-    backdrop-filter: blur(5px) !important;
-    -webkit-backdrop-filter: blur(5px) !important;
+    display: none !important;
   }
 
   .about-hero h1 {
@@ -1019,16 +1018,16 @@
 
   .about-hero-intro {
     font-size: 14.5px !important;
-    line-height: 1.68 !important;
-    color: #ffffff !important;
-    background: rgba(1, 32, 97, 0.55) !important;
-    backdrop-filter: blur(10px) !important;
-    -webkit-backdrop-filter: blur(10px) !important;
-    border: 1px solid rgba(3, 199, 251, 0.28) !important;
-    padding: 14px 16px !important;
-    border-radius: 14px !important;
-    box-shadow: 0 8px 24px rgba(1, 26, 77, 0.45) !important;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65) !important;
+    line-height: 1.65 !important;
+    color: #f1f5f9 !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-shadow: 0 2px 10px rgba(1, 32, 97, 0.7) !important;
     margin-bottom: 22px !important;
   }
 }
@@ -1123,7 +1122,7 @@
 @media (max-width: 480px) {
   .about-hero-intro {
     font-size: 13.5px !important;
-    padding: 12px 14px !important;
+    padding: 0 !important;
     line-height: 1.62 !important;
   }
 

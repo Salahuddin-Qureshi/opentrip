@@ -1338,6 +1338,30 @@
   gap: 16px !important;
 }
 
+.destinations-nav-row .button,
+.experiences-nav-row .button {
+  background: var(--orange, #fb8902) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--orange, #fb8902) !important;
+  border-radius: 999px !important;
+  min-height: 40px !important;
+  height: 40px !important;
+  padding: 0 20px !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  gap: 8px !important;
+  box-shadow: 0 4px 14px rgba(251, 137, 2, 0.35) !important;
+  transition: all 0.25s ease !important;
+}
+
+.destinations-nav-row .button:hover,
+.experiences-nav-row .button:hover {
+  background: var(--orange-hover, #e07900) !important;
+  border-color: var(--orange-hover, #e07900) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(251, 137, 2, 0.45) !important;
+}
+
 .destinations-nav-btns {
   display: flex !important;
   align-items: center !important;

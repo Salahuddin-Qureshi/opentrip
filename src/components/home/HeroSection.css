@@ -253,6 +253,30 @@
 }
 
 @media (max-width: 768px) {
+  .hero-image {
+    display: none !important;
+  }
+
+  .hero {
+    background: linear-gradient(180deg, #011438 0%, #012061 50%, #022f82 100%) !important;
+  }
+
+  .hero-shade {
+    display: none !important;
+  }
+
+  .hero-body {
+    min-height: auto !important;
+    padding-top: 28px !important;
+    padding-bottom: 56px !important;
+  }
+
+  .scroll-cue {
+    position: static !important;
+    margin-top: 26px !important;
+    margin-bottom: 10px !important;
+  }
+
   .hero-actions {
     display: flex !important;
     flex-direction: row !important;
@@ -294,13 +318,12 @@
 
 @media (max-width: 700px) {
   .hero-body {
-    padding-top: 36px;
-    padding-bottom: 120px;
+    min-height: auto !important;
+    padding-top: 28px !important;
+    padding-bottom: 46px !important;
   }
   .hero-shade {
-    mask-image: none;
-    -webkit-mask-image: none;
-    background: rgba(1, 26, 77, 0.52);
+    display: none !important;
   }
   .hero-copy {
     padding: 0;

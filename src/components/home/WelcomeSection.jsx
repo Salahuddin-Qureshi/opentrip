@@ -38,6 +38,10 @@ export default function WelcomeSection({ onPlan }) {
                 </div>
                 <div className="welcome-highlight-item">
                   <span className="highlight-icon">✓</span>
+                  <span>SECP Registered (Pvt.) Ltd.</span>
+                </div>
+                <div className="welcome-highlight-item">
+                  <span className="highlight-icon">✓</span>
                   <span>100% Transparent Quotations</span>
                 </div>
               </div>

@@ -26,7 +26,7 @@ export default function HeroSection({ onPlan }) {
       <div className="hero-body container">
         <div className="hero-copy">
           <p className="eyebrow">
-            Your travel partner <span>·</span> Discover the world with confidence.
+            Your Travel Partner
           </p>
           <h1 id="hero-title">
             Explore the World

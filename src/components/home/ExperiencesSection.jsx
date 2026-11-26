@@ -48,7 +48,7 @@ export default function ExperiencesSection({ onSelect }) {
           </p>
           <div className="experiences-nav-row">
             <Button
-              variant="outline"
+              variant="primary"
               onClick={() => {
                 if (nav?.navigate) {
                   nav.navigate("packages");

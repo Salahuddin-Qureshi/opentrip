@@ -905,12 +905,24 @@
 }
 
 @media (max-width: 768px) {
+  .hero--service .hero-image {
+    display: none !important;
+  }
+
+  .hero--service {
+    background: linear-gradient(180deg, #011438 0%, #012061 50%, #022f82 100%) !important;
+  }
+
+  .hero--service .hero-shade {
+    display: none !important;
+  }
+
   .hero--service .hero-body {
     height: auto;
-    min-height: 390px;
+    min-height: auto !important;
     max-height: none;
     padding-top: 24px;
-    padding-bottom: 70px;
+    padding-bottom: 50px !important;
   }
   .hero--service h1 {
     font-size: clamp(28px, 6.5vw, 38px);
